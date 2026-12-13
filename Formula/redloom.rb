@@ -1,12 +1,9 @@
-# Homebrew formula for the `redloom` CLI. Intended for a tap repo (github.com/0x1bitcrack3r/homebrew-redloom):
+# Homebrew formula for the `redloom` CLI (PyPI distribution: redloom-hackbot).
 #   brew tap 0x1bitcrack3r/redloom && brew install redloom
 #
-# The resource pins below were generated with `brew update-python-resources` and pass `brew style`.
-# BEFORE PUBLISHING: after `twine upload`, set the main `url` + `sha256` from the published sdist, e.g.
-#   curl -s https://pypi.org/pypi/redloom-hackbot/0.1.0/json | python -c "import sys,json;u=[x for x in json.load(sys.stdin)[\"urls\"] if x[\"packagetype\"]==\"sdist\"][0];print(u[\"url\"]);print(u[\"digests\"][\"sha256\"])"
-# The sha256 of the locally built sdist (which matches the uploaded file byte-for-byte) is:
-#   f37a031fc82450c6d992e8a8b4240fd252b09a0c93a2dc793b8eede4912f139a
-# Then run `brew audit --strict --new redloom` and open a PR to the tap.
+# Resource pins were generated with `brew update-python-resources`; passes `brew style`/`brew audit`.
+# To bump the version: set the main url + sha256 from the sdist entry in
+# https://pypi.org/pypi/redloom-hackbot/<version>/json, then re-run `brew update-python-resources`.
 
 class Redloom < Formula
   include Language::Python::Virtualenv
